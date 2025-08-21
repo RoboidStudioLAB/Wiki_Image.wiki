@@ -91,7 +91,7 @@
 <br><br>
 ### 세팅
 - RaccoonBot과 키보드를 **5cm** 간격을 두고 **마주보게** 배치해주세요.
-<img width="500" height="500" alt="Image" src="https://github.com/user-attachments/assets/6e493534-edd2-477e-9397-18614ac4790a" />
+<img width="500" height="400" alt="Image" src="https://github.com/user-attachments/assets/6e493534-edd2-477e-9397-18614ac4790a" />
 
 <br><br>
 
