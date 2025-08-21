@@ -79,13 +79,11 @@
 
 
 # 준비물 및 방법
-### 하드웨어
+### 준비물
 - RaccoonBot
 - 키보드용 말단 장치
 - PC (Windows 권장)
 - 키보드 (Coms 블루투스 키보드(미니) V3.0 또는 RaccoonBot이 모두 상호작용 가능한 크기)
-
-### 소프트웨어
 - Python 3.9+
 - 패키지: `roboid`, `threading`, `keyboard`, `ctypes`, `time`
 
