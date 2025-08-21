@@ -95,7 +95,7 @@
 
 <br><br>
 
-- **Joint 4**가 **수직**으로 키보드를 누를 수 있게 위치를 조절하며 **key_mapping** 함수를 수정합니다.
+- **Joint 4**가 **수직**으로 키의 정중앙을 누를 수 있게 위치를 조절하며 **key_mapping** 함수를 수정합니다.
 <img width="500" height="400" alt="Image" src="https://github.com/user-attachments/assets/73220c2d-ced2-4b4c-8178-90f19193a4b0" />
 
 <br><br>
