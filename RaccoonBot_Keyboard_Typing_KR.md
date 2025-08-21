@@ -120,8 +120,7 @@
 
   <img width="1520" height="438" alt="Image" src="https://github.com/user-attachments/assets/3a01331f-c1b0-402b-b966-d7c0ff4fa67c" />
 
-<br><br>
-
+<br>
 
 ---
 
