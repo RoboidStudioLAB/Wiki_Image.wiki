@@ -52,6 +52,12 @@
 ***
 
 ## 주요 함수 설명
+
+<details>
+<summary> 시작하기 </summary>
+<img width="397" height="317" alt="image" src="https://github.com/user-attachments/assets/42bacc32-f718-4ca5-886e-58ab3636eb01" />
+</details>
+
 <details>
 <summary>기본 설정 함수</summary>
 
