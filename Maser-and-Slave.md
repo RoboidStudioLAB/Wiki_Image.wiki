@@ -47,6 +47,8 @@
 
 <details>
 <summary>Flow Chart 확인</summary>
+<img width="875" height="591" alt="image" src="https://github.com/user-attachments/assets/fd5596be-861c-469b-b8e3-5fe22c8c836f" />
+
 </details>
 
 ***
