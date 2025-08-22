@@ -1,0 +1,67 @@
+# 라쿤 Master and Slave 예제
+
+<br> 
+
+**해당 예제는 라쿤 신제품 개발 프로젝트 중, 인턴이 작성한 테스트 예제입니다.**
+
+<br>
+
+**블록 컴포저 바로가기** 
+[Block Composer](https://rbmate.com/BlockComposer/)
+  
+**로보메이션 깃허브 바로가기**
+[Robomation github](https://github.com/RobomationLAB)
+***
+
+<br><br>
+
+### [초보자를 위한 블록컴포저 환경설정 가이드](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/%EB%B8%94%EB%A1%9D%EC%BB%B4%ED%8F%AC%EC%A0%80-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
+### [ 하드웨어 설명 ](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/%EB%9D%BC%EC%BF%A4-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85)
+
+<br>
+
+# 예제 설명
+
+#### 1. 라쿤0 : Master , 라쿤1 : Slave 
+#### 2. Master를 손으로 움직이면, 이에 맞게 Slave가 동작합니다.
+#### 3. home 버튼 클릭 시, Master와 Slave 모두 home 상태로 돌아옵니다.
+#### 4. play 버튼 클릭 시, 말단 장치 고정 수직/ 수평으로 설정됩니다.
+#### 5. erase 버튼 클릭 시, 말단 장치 고정 안함으로 설정됩니다.
+#### 6. pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기가 동작합니다.
+#### 7. 2025 여름 전시회에서 사용된 예제입니다.
+
+***
+
+# 준비물 및 주의사항
+#### 1. 라쿤 2대를 준비합니다. (라쿤0 : Master , 라쿤1 : Slave)
+#### 2. Block Composer에서 소스코드를 불러온 뒤, 로봇과 연결해줍니다.
+#### 3. Slave가 Master의 움직임을 따라가지 못한다면, Master를 움직여서 Slave의 엔코더값에 맞춰주세요.
+***
+
+# 코드 설명
+
+## 코드 개요
+1. 라쿤0 을 움직이면, 이에 맞게 라쿤1이 동작합니다.
+2. P 제어 개념을 사용하여, 작성되었습니다.
+3. 라쿤의 속도 제어 모드를 사용하였습니다.
+***
+
+## Flow Chart
+
+<details>
+<summary>Flow Chart 확인</summary>
+</details>
+
+***
+
+## 주요 함수 설명
+<details>
+<summary>기본 설정함수</summary>
+
+</details>
+
+
+
+
+
+***
