@@ -1,4 +1,4 @@
-## 4DoF Kinematics
+# 4DoF Kinematics
  
  기구학은 로봇의 관절 좌표와 공간의 배치를 다루는 학문이다.
  
@@ -24,7 +24,7 @@
  
  ---
  
- **Forward Kinematics (순기구학)**
+ ## 1. Forward Kinematics (순기구학)
  
  각 관절의 각도를 기반으로 End Effector(말단)의 좌표를 구한다.
  
@@ -50,7 +50,7 @@
  
  ---
  
- **Inverse Kinematics (역기구학)**
+ ## 2.Inverse Kinematics (역기구학)
  
  End Effector의 위치 (X,Y,Z)를 기반으로 각도를 구한다.
  
