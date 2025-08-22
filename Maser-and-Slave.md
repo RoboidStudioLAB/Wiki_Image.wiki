@@ -56,11 +56,19 @@
 
 ## 주요 함수 설명
 <details>
-<summary>기본 설정함수</summary>
+<summary>기본 설정 함수</summary>
 
 </details>
 
+<details>
+<summary>Button Event 함수</summary>
 
+</details>
+
+<details>
+<summary>제어기 함수</summary>
+
+</details>
 
 
 
