@@ -96,14 +96,12 @@ P제어 개념을 사용하여, 동작시키는 함수
 <br>
 <img width="864" height="1009" alt="image" src="https://github.com/user-attachments/assets/93c2cc48-6389-4bde-9e74-c2bd49a0a178" />
 
+</details>
 
+<details>
+<summary> 주석 </summary>
 
-
-
-
-
-
-
+<img width="532" height="806" alt="image" src="https://github.com/user-attachments/assets/87979595-51a0-46f9-95df-befcdef7102f" />
 </details>
 
 ***
