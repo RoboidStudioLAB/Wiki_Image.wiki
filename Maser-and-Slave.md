@@ -58,18 +58,52 @@
 <details>
 <summary>기본 설정 함수</summary>
 
+<img width="356" height="173" alt="image" src="https://github.com/user-attachments/assets/0fd2a442-a7e3-4e80-b7a3-9300ed7573f6" />
+
+
 </details>
 
 <details>
 <summary>Button Event 함수</summary>
+<br>
+power 버튼 클릭 시,  home상태로 초기화
+<br>
+<img width="617" height="307" alt="image" src="https://github.com/user-attachments/assets/74d12dbe-5092-4c80-b377-558a827acc3e" />
+
+<br>
+
+play 버튼 클릭 시, 말단 장치 고정을 수직 / 수평으로 설정
+<br>
+<img width="627" height="801" alt="image" src="https://github.com/user-attachments/assets/41867054-0fdc-4e7b-be7a-61a6436b3de3" />
+<br>
+
+erase 버튼 클릭 시, 말단 장치 고정을 안함으로 설정
+<br>
+<img width="632" height="544" alt="image" src="https://github.com/user-attachments/assets/93cbd7e1-b70e-4c3e-8513-d39bec28bc33" />
+<br>
+
+pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기 수행
+<br>
+<img width="642" height="626" alt="image" src="https://github.com/user-attachments/assets/6c41bf27-2c80-415b-8d15-fe2897983230" />
+<br>
 
 </details>
 
 <details>
 <summary>제어기 함수</summary>
 
+P제어 개념을 사용하여, 동작시키는 함수
+<br>
+<img width="864" height="1009" alt="image" src="https://github.com/user-attachments/assets/93c2cc48-6389-4bde-9e74-c2bd49a0a178" />
+
+
+
+
+
+
+
+
+
 </details>
-
-
 
 ***
