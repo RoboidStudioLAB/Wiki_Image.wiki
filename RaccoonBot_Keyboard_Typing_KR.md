@@ -9,7 +9,7 @@ RaccoonBot이 입력된 문장을 직접 키보드로 반복 타이핑하는 예
 예제에는 **잘못된 입력 감지**, **대/소문자 감지**, **키 입력 감지/재시도** 기능이 있습니다.
 <br>
 
-[작동영상]
+ <img width="500" alt="Image" src="https://github.com/user-attachments/assets/922f348e-4223-48b0-a655-dfa4bb3dde81" />
 
 <br><br>
 
@@ -27,7 +27,7 @@ RaccoonBot이 입력된 문장을 직접 키보드로 반복 타이핑하는 예
 
 ## 1. 준비물
 
-[*예제 파일 다운로드*](링크)
+[*예제 파일 다운로드*](https://www.dropbox.com/scl/fi/qfy0d8zu9ey9oe13lejax/Raccoon_Keyboard_Typing.py?rlkey=qgfx0zc0tefwx7ai0kjuxfb8n&st=q20p6q1b&dl=0)
 
 | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 |
 | :---: | :---: | :---: | :---: |
@@ -91,6 +91,10 @@ RaccoonBot이 입력된 문장을 직접 키보드로 반복 타이핑하는 예
 - **오른쪽 위 재생 버튼**을 눌러 코드를 실행합니다.
 
   <img width="1500" alt="Image" src="https://github.com/user-attachments/assets/4f7ce5bf-3c7b-467f-bde2-eb4daea5f131" />
+
+<br><br>
+
+- 만약 키보드가 PC와 **블루투스** 또는 **유선**으로 **연결**되어 있는 경우, **메모장**을 켜 입력이 되도록 **커서로 클릭**합니다.
 
 <br><br>
 
@@ -492,9 +496,8 @@ while True:
 
 
 ## 7. 관련 내용
-- 내용에 사용된 이론에 대해서 소개하는 란 입니다.  
-- 개별 문서로 링크 걸기
 
+[4DoF Kinematics](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/4Dof-Kinematics(%EA%B8%B0%EA%B5%AC%ED%95%99))
 
 <br>
 
