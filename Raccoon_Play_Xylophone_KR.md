@@ -35,8 +35,8 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 |
 | :---: | :---: | :---: | :---: |
-| Raccoon<br> (1개) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/6aed75da-3092-4295-9ef7-e8956efa5bae" /> | 실로폰용 말단 장치<br> (1개) | <img width="50" alt="Image" src="https://github.com/user-attachments/assets/4c2f9d5a-0253-4ff0-b5cf-58f43507cfec" /> |
-| 실로폰<br> (1개) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/d03b4532-8ac9-4c96-a1a5-9764d744256b" /> | Block Composer | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/62366b02-9b80-41fc-951b-b54c51f5814b" /> |
+| Raccoon<br> (1개) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/6aed75da-3092-4295-9ef7-e8956efa5bae" /> | 실로폰용 말단 장치<br> (1개) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/f94e3aae-e7ef-447d-921e-71b026d86c87" /> |
+| 실로폰<br> (1개) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/dba46449-236b-4273-bb72-1256359cb4c0" /> | Block Composer | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/f06909aa-91f6-4f47-8c4d-2a0044d99c49" /> |
 
 <br><br>
 
@@ -76,7 +76,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 - 이후 RaccoonBot의 **말단 장치 끝** 부분을 건반마다 위치시키고 **Joint 1번의 각도**를 확인하고 기록합니다.
 
-  ![영상](https://github.com/user-attachments/assets/da25ee2b-a504-4808-9dac-b28de3ac115a)
+  ![image](https://github.com/user-attachments/assets/7c0af05e-3e12-4c50-9b51-6e42bec4b83a)
 
 <br>
 
