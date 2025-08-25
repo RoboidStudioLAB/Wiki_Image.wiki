@@ -198,20 +198,83 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 ## 6. 코드 설명
 <details>
-<summary><b>라이브러리</b></summary>
+<summary><b>시작하기():</b></summary>
     
-``` python
-from roboid import *        # RaccoonBot 제어를 위한 라이브러리
-import threading            # 멀티스레딩(동시에 여러 작업 실행) 지원
-import keyboard             # 키보드 입력 감지 라이브러리 (Windows 관리자 권한 필요)
-import ctypes               # Windows API 호출 (Caps Lock 상태 확인용)
-import time                 # 시간 관련 함수 (대기, 경과시간 계산 등)
-from threading import Lock  # 스레드 동기화를 위한 Lock 객체
-```
-</details>
+- 사용자에게 원하는 노래의 **제목**을 입력 받아 **'song' 변수**에 저장합니다.
+
+  <img width="500" alt="Image" src="이미지" />
 
 
 <br><br>
+
+- Raccoon의 **초기 설정**을 수행합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+- **각도 제어 모드**로 Raccoon을 **초기 연주 자세**로 설정하고, **속도 제어 모드**로 변경합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+- 사용자가 입력한 노래 제목 **'song'**의 값에 따라 **악보(sheet)**를 설정합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+- **'연주 시작'** 함수를 통해 실로폰을 연주하고 끝나면 **'start' 변수**를 0으로 설정하여 Raccoon을 정지합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+- 사용자에게 원하는 노래의 **제목**을 입력 받아 **'song' 변수**에 저장합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+
+</details>
+
+
+<br>
+
+
+---
+
+
+<details>
+<summary><b>무한 반복하기():</b></summary>
+    
+ㅁㅁㅁ
+
+</details>
+
+
+<br>
+
+
+---
+
+
+<details>
+<summary><b>함수</b></summary>
+    
+ㅁㅁㅁ
+
+</details>
+
+
+<br>
 
 
 ---
