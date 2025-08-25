@@ -165,31 +165,30 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 
 ## 5. 작동 알고리즘
-- 사용자가 코드에 반복 타이핑할 문장을 **영어**로 **["문장"]** 입력하고 코드를 실행합니다. 
+- 사용자에게 **노래 제목**을 입력 받아 **악보**를 설정합니다.
 
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/78056e0e-83d0-4392-a9c0-40b78b0fce89" />
+  <img width="500" alt="Image" src="이미지" />
 
-<br><br>
-
-- Raccoon이 **타이핑 자세**로 이동 후 **로그 출력**과 **BEEP 소리**와 함께 타이핑을 시작합니다.
-
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/34250add-1295-4f03-a9b1-9cd1ad9e8a80" />
 
 <br><br>
 
-- 대문자는 **Caps Lock 토글**로 제어하여 입력합니다.
+- **'start', 'swing' 변수**에 따라 Raccoon의 **속도 설정**을 **무한 반복**합니다.
 
-  <img width="500" height="150" alt="Image" src="https://github.com/user-attachments/assets/73b41e4c-7390-4573-9e8a-c1aa441eb596" />
+  <img width="500" alt="Image" src="이미지" />
 
-<br><br>
-
-- 입력 도중 실시간으로 잘못된 키 입력을 감지하며 **오입력**시 **ENGINE 소리**와 함께 **단어를 건너뛰고 Enter** 후 다음 단어로 진행합니다.
-
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/589bf472-e314-411e-bfb2-37913c58b777" />
 
 <br><br>
 
-- 오류 없이 문장 입력을 완료하면 초기 자세로 돌아와 **GOOD JOB 소리**를 내고 다음 문장을 다시 작성합니다.
+- **연주 시작 함수**를 통해 **시작 위치 이동** -> **건반 타격(위치 이동, 타격)** 을 **악보 길이만큼 반복**합니다.
+
+  <img width="500" height="150" alt="Image" src="이미지" />
+
+<br><br>
+
+- 연주가 완료되면 **'start' 변수**를 **0**으로 설정해 정지합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
 
 <br><br>
 
