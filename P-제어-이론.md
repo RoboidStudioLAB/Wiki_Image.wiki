@@ -7,7 +7,7 @@
 
 - p 제어는 위 식과 같이 오차를 상수(p gain)와 곱해서 input에 그대로 적용한다.
 - 이 p제어에서 사용하는 상수를 p gain이라 하며, 이 상수의 값에 따라 오차에 대한 input 정도가 달라진다. 
-- P 제어식 : input = error * pgain**
+- P 제어식 : input = error * p gain**
 
 
 <br><br>
