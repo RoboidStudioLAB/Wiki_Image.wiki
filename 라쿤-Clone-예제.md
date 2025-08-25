@@ -5,7 +5,7 @@
 
 <div style="text-align: center;">
 
-  ![영상](https://github.com/user-attachments/assets/0c51227d-5e46-4787-9274-9f81a2c467e7)
+<img width="400"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/0c51227d-5e46-4787-9274-9f81a2c467e7" />
 
 </div> 
 
