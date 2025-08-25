@@ -17,7 +17,7 @@
 ---
 **이 예제는 라쿤0 을 움직이면, 이에 맞게 라쿤1이 동작하는 예제입니다.**
 <br>
-[작동영상]
+
 <div style="text-align: center;">
 
   ![영상](https://github.com/user-attachments/assets/0c51227d-5e46-4787-9274-9f81a2c467e7)
