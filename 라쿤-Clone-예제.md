@@ -29,8 +29,7 @@
 
 ## 1. 준비물
 
-<br>
-      | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 | 
+   | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 | 
    | :---: | :---: | :---: | :---: |
    | 라쿤(5대 ) |  <img width="200" alt="Image" src="https://github.com/user-attachments/assets/6aed75da-3092-4295-9ef7-e8956efa5bae" /> | USB동글<br> ( 5개 ) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/fa6cd2c0-6b81-4f6f-bdc1-1d644c025d83" />
   
