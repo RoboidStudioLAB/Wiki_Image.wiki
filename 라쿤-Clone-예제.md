@@ -97,6 +97,8 @@
 - play 버튼 클릭 시, 말단 장치 고정 수직/ 수평으로 설정됩니다.
 - erase 버튼 클릭 시, 말단 장치 고정 안함으로 설정됩니다.
 - pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기가 동작합니다.
+
+
 <br><br>
 
 
@@ -177,9 +179,11 @@
 <img width="532" height="806" alt="image" src="https://github.com/user-attachments/assets/87979595-51a0-46f9-95df-befcdef7102f" />
 </details>
 
+<br><br>
+
 ***
 
-<br><br>
+<br>
 
 
 ---
