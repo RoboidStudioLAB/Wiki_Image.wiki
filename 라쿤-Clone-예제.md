@@ -3,8 +3,19 @@
 
 
 
-***
+<div style="text-align: center;">
 
+  ![영상](https://github.com/user-attachments/assets/0c51227d-5e46-4787-9274-9f81a2c467e7)
+
+</div> 
+
+
+**이 예제는 라쿤 0 을 움직이면, 이에 맞게 라쿤 1 이 동작하는 예제입니다.**
+
+
+<br><br>
+
+---
 
 #### [하드웨어 설명](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/%EB%9D%BC%EC%BF%A4-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85)
 
@@ -15,16 +26,8 @@
 #### [초보자를 위한 블록컴포저 환경설정 가이드](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/%EB%B8%94%EB%A1%9D%EC%BB%B4%ED%8F%AC%EC%A0%80-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 
----
-**이 예제는 라쿤 0 을 움직이면, 이에 맞게 라쿤 1 이 동작하는 예제입니다.**
-
-<br>
-
-<div style="text-align: center;">
-
-  ![영상](https://github.com/user-attachments/assets/0c51227d-5e46-4787-9274-9f81a2c467e7)
-
-</div>   
+***
+  
 <br><br>
 
 
