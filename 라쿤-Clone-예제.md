@@ -1,6 +1,7 @@
 # [Clone]
+<img width="400"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/887af65e-e152-46f5-91c2-1885a71f3d78" />
 
-**해당 문서는 Raccoon의 테스트 예제 설명 문서입니다.**
+
 
 ***
 
@@ -16,6 +17,7 @@
 
 ---
 **이 예제는 라쿤 0 을 움직이면, 이에 맞게 라쿤 1 이 동작하는 예제입니다.**
+
 <br>
 
 <div style="text-align: center;">
