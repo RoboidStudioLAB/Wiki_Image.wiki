@@ -56,27 +56,71 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 <br><br>
 
-- **Joint 4**가 **수직**으로 키의 정중앙을 누를 수 있게 위치를 조절하며 **key_mapping** 함수를 수정합니다.
+- RaccoonBot의 각도를 위에서부터 **21, -65, -52, 0**으로 설정하여 **실로폰 연주 준비 자세**로 이동합니다.
 
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/73220c2d-ced2-4b4c-8178-90f19193a4b0" />
+  <img width="1000" alt="Image" src="https://github.com/user-attachments/assets/91f98b82-1757-4f7c-b0d1-4b24a3577e6a" />
 
-<br><br>
+<br>
 
-- **key_mapping** 함수와 **RaccoonBot**의 **XYZ 좌표계**는 다음과 같습니다. (단위: cm)
+  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/628d7508-d10e-4e88-a380-71196ccd79e4" />
 
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/12c8777d-20ad-4e7d-983b-cd4033817549" /> <img width="500" alt="Image" src="https://github.com/user-attachments/assets/02a18a92-bdf9-423a-80f0-47903d1bed77" />
-
-<br><br>
-
-- **Z축**의 경우 키보드를 완전히 누르는 좌표보다 **0.2cm 더 낮게** 설정합니다.
-
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/8f6145cb-52f2-431c-8cac-0dfb8f1fadff" />
 
 <br><br>
 
-- **1 ~ 0** | **a ~ z** | **,** | **.** | **Caps lock** | **Space** | **Enter**의 좌표를 모두 수정하고 문장 입력에 차례대로 입력하며 확인합니다.
+- RaccoonBot의 **실로폰 연주 준비 자세**에 맞춰 **말단 장치 끝** 부분이 실로폰의 **가운데 건반 바깥쪽**에 오도록 배치합니다.
+  
+  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/f03301e8-6af5-42c8-a1f1-5427d3efa00b" />
 
-  <img width="1500" alt="Image" src="https://github.com/user-attachments/assets/3a01331f-c1b0-402b-b966-d7c0ff4fa67c" />
+
+<br><br>
+
+- 이후 RaccoonBot의 **말단 장치 끝** 부분을 건반마다 위치시키고 **Joint 1번의 각도**를 확인하고 기록합니다.
+
+  ![영상](https://github.com/user-attachments/assets/da25ee2b-a504-4808-9dac-b28de3ac115a)
+
+<br>
+
+  <img width="1000" alt="Image" src="https://github.com/user-attachments/assets/16d1d24a-2812-4023-bd61-98b164ef8a3c" />
+
+
+<br><br>
+
+- 기록한 **Joint 1번의 각도**를 음에 맞춰 **각도값**을 수정합니다.
+
+  <img width="400" alt="Image" src="https://github.com/user-attachments/assets/50ffca25-58e8-4798-9315-8fd4f1973e63" />
+
+
+<br><br>
+
+### 악보 작성 방법
+
+- **시작하기():** 의 아래 **if문** 하나를 복사하여 아래 붙여넣습니다.
+
+  <img width="400" alt="Image" src="https://github.com/user-attachments/assets/d9966f64-3c63-4340-bbac-873243735cf7" />
+
+
+<br><br>
+
+- **song = "노래제목"** 을 수정하고 아래 축소된 블록을 **확장**하여 악보를 작성합니다.
+
+  <img width="400" alt="Image" src="https://github.com/user-attachments/assets/7f5683d2-3afd-40a4-9aa1-29092f3e7801" /> <img width="400" alt="Image" src="https://github.com/user-attachments/assets/2f8c9861-eac3-4434-82b7-9a8248786fdd" />
+
+
+<br><br>
+
+- 기능은 다음과 같습니다.
+  | 표시 | 기능 |
+  | --- | --- |
+  | 도(C4) | **Joint 1**을 **도**에 해당하는 각도로 이동합니다. |
+  | 레(D4) | **Joint 1**을 **레**에 해당하는 각도로 이동합니다. |
+  | 미(E4) | **Joint 1**을 **미**에 해당하는 각도로 이동합니다. |
+  | 파(F4) | **Joint 1**을 **파**에 해당하는 각도로 이동합니다. |
+  | 솔(G4) | **Joint 1**을 **솔**에 해당하는 각도로 이동합니다. |
+  | 라(A4) | **Joint 1**을 **라**에 해당하는 각도로 이동합니다. |
+  | 시(B4) | **Joint 1**을 **시**에 해당하는 각도로 이동합니다. |
+  | 또(C5) | **Joint 1**을 **또**에 해당하는 각도로 이동합니다. |
+  | (띄어쓰) | **Joint 1**을 **반박자** 쉽니다. |
+
 
 <br><br>
 
@@ -85,25 +129,24 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 
 ## 3. 작동하기
-- 코드에 반복 타이핑할 문장을 **영어**로 **["문장"]** 과 같이 입력합니다. 
+- 오른쪽 위 **실행 버튼**을 클릭합니다.
 
   <img width="500" alt="Image" src="https://github.com/user-attachments/assets/78056e0e-83d0-4392-a9c0-40b78b0fce89" />
 
-<br><br>
-
-- 여러 문장의 경우 다음과 같이 **["문장 1", "문장 2"]** 로 나눠서 작성합니다.
-
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/237277ba-68a3-42e8-8a9b-6d395765a971" />
 
 <br><br>
 
-- **오른쪽 위 재생 버튼**을 눌러 코드를 실행합니다.
+- 사용자가 코드를 실행해 **미리 작성된 악보** 또는 **새롭게 작성한 악보**를 선택합니다.
 
-  <img width="1500" alt="Image" src="https://github.com/user-attachments/assets/4f7ce5bf-3c7b-467f-bde2-eb4daea5f131" />
+  <img width="1000" alt="Image" src="https://github.com/user-attachments/assets/27057df5-add4-470b-b4bb-6389b5673905" />
+
 
 <br><br>
 
-- 만약 키보드가 PC와 **블루투스** 또는 **유선**으로 **연결**되어 있는 경우, **메모장**을 켜 입력이 되도록 **커서로 클릭**합니다.
+- RaccoonBot이 악보에 맞춰 이동하여 **건반을 타격**하며 실로폰을 연주합니다.
+
+  <img width="715" height="166" alt="Image" src="https://github.com/user-attachments/assets/237277ba-68a3-42e8-8a9b-6d395765a971" />
+
 
 <br><br>
 
