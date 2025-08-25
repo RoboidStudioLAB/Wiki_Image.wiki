@@ -42,10 +42,11 @@
  $$X = P \cos(\theta_1), \quad Y = P \sin(\theta_1)$$
  
  * **최종 정리:**
+
  $$\begin{aligned}
  X &= (L_2 \cos(\theta_2) + L_3 \cos(\theta_2+\theta_3) + L_4)\cos(\theta_1) \\
  Y &= (L_2 \cos(\theta_2) + L_3 \cos(\theta_2+\theta_3) + L_4)\sin(\theta_1) \\
- Z &= L_1 + L_2 \sin(\theta_2) + L_3 \sin(\theta_2+\theta_3)
+ Z &= L_1 + L_2 \sin(\theta_2) + L_3 \sin(\theta_2+\theta_3) 
  \end{aligned}$$
  
  ---
