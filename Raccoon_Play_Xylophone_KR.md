@@ -131,7 +131,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 ## 3. 작동하기
 - 오른쪽 위 **실행 버튼**을 클릭합니다.
 
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/78056e0e-83d0-4392-a9c0-40b78b0fce89" />
+  <img width="1000" alt="Image" src="https://github.com/user-attachments/assets/e29aa02b-faec-418b-9f47-a35e5e69cdf1" />
 
 
 <br><br>
