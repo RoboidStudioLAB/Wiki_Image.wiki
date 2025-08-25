@@ -21,8 +21,8 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 그릴 수 있는 도형으로 **원**, **세모**, **네모**, **하트**, **별**이 있습니다.
 <br>
 
-  ![Image](https://github.com/user-attachments/assets/d049f383-0312-46b3-8663-1aba726f1e6d)
-
+  ![Image](https://github.com/user-attachments/assets/d049f383-0312-46b3-8663-1aba726f1e6d) ![Image](https://github.com/user-attachments/assets/d049f383-0312-46b3-8663-1aba726f1e6d) ![Image](https://github.com/user-attachments/assets/d049f383-0312-46b3-8663-1aba726f1e6d)
+ 
 <br><br>
 
 
