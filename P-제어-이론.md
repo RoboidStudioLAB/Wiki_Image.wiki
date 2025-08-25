@@ -1,7 +1,7 @@
 
 ## P 제어란
 
-#### P제어(비례제어)는 목표값과 현재 값의 차이에 비례하여 조작량을 조절하는 제어방식으로 쉽게 이야기하면 오차의 정도가 input에 1차 곡선(y=ax)으로 적용된다는 뜻이다.
+***P제어(비례제어)는 목표값과 현재 값의 차이에 비례하여 조작량을 조절하는 제어방식으로 쉽게 이야기하면 오차의 정도가 input에 1차 곡선(y=ax)으로 적용된다는 뜻이다.***
 
 <img width="217" height="76" alt="image" src="https://github.com/user-attachments/assets/dbedd692-eef9-438e-a648-dba41636cc7e" />  
 
@@ -21,7 +21,7 @@
 
 ## P 제어의 한계
 
-**하지만, p제어는 현재 output이 목표 output에 도달하지 못하고 진동하는 오실레이션 현상이 발생한다는 단점이 있다.**
+***하지만, p제어는 현재 output이 목표 output에 도달하지 못하고 진동하는 오실레이션 현상이 발생한다는 단점이 있다.***
 
 <img width="541" height="341" alt="image" src="https://github.com/user-attachments/assets/7fb34509-5dae-48b3-9330-c76288c034ba" />
 
