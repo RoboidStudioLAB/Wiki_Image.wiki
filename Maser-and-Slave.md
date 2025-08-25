@@ -28,12 +28,11 @@
 
 
 ## 1. 준비물
-[*예제 파일 다운로드*](링크)
-- 준비물을 작성하는란 입니다. (표를 통해 깔끔하게 정리합니다.)
+[*예제 파일 다운로드*]
+<br>
       | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 | 
    | :---: | :---: | :---: | :---: |
-   | 햄스터 S<br>( 2개 ) | <img width="200" height="200" alt="1_1햄스터" src="https://github.com/user-attachments/assets/9b1f9ac0-0d80-43fd-b951-1c713d7a5312" /> | 라쿤<br> ( 1개 ) | <img width="200" height="150" alt="1_2라쿤" src="https://github.com/user-attachments/assets/3353bc44-47bb-475d-a091-29959da99dc9" />
-   | 햄스터 <br>경기장 세트 <br> ( 1개 )| <img width="200" height="200" alt="1_3경기장" src="https://github.com/user-attachments/assets/a8ffb788-cf88-4e53-a505-fc0660d05e78" /> | 햄스터 S <br>AI 카메라<br> ( 1개 ) | <img width="200" height="180" alt="1_4햄스터 S AI 카메라" src="https://github.com/user-attachments/assets/5c16ca9e-9835-4e82-86d5-10dd092320d2" />
+   | 라쿤(5대 ) |  <img width="200" alt="Image" src="https://github.com/user-attachments/assets/6aed75da-3092-4295-9ef7-e8956efa5bae" /> | USB동글<br> ( 5개 ) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/fa6cd2c0-6b81-4f6f-bdc1-1d644c025d83" />
   
 <br><br>
 
@@ -42,7 +41,9 @@
 
 
 ## 2. 초기 환경 구성
-- 초기 환경을 어떻게 구성할지에 대해 작성하는 란 입니다.
+- 라쿤 2대를 준비합니다. (라쿤0 : Master , 라쿤1 : Slave)
+- Block Composer에서 소스코드를 불러온 뒤, 로봇과 연결해줍니다.
+- Slave가 Master의 움직임을 따라가지 못한다면, Master를 움직여서 Slave의 엔코더값에 맞춰주세요.
 
 <br><br>
 
@@ -51,16 +52,36 @@
 
 
 ## 3. 작동하기
-- 블록 컴포저나 파이썬을 통해 작동하는 방법을 적는 란입니다.
+
+<br>
+
+- 라쿤 2대를 Block Composer와 연결해줍니다.
+
+<img width="112" height="172" alt="image" src="https://github.com/user-attachments/assets/7ca8e315-f213-4367-9b81-27cc67aa98fc" />
+
 
 <br><br>
 
+- 돋보기 기능을 사용하여, 라쿤0 / 라쿤1 을 구분해주세요.
+
+<img width="554" height="330" alt="image" src="https://github.com/user-attachments/assets/1d426999-c9a4-490c-89de-93898c9381b4" />
+
+
+<br><br>
+
+- 코드 실행을 누른 뒤, 라쿤0을 조작해주세요.
+
+<img width="540" height="487" alt="image" src="https://github.com/user-attachments/assets/4508592e-f0f4-41bb-9ae0-9e464c743a4a" />
+
+
+<br><br>
 
 ---
 
 
 ## 4. 오류 발생시 해결 방법
-- 발생 가능한 오류에 대해서 적어두는 란 입니다.
+- 라쿤0 을 너무 빠르게 동작 시킬 경우, 라쿤1이 움직임을 따라가지 못할 수 있습니다.
+- 라쿤1이 라쿤0의 관절 움직임을 따라가지 못하는 경우, 손으로 조작하는 라쿤0의 엔코더 값을 라쿤1에 맞춰주세요.
 
 <br><br>
 
@@ -78,7 +99,63 @@
 
 
 ## 6. 코드 설명
-- 코드를 설명해주는 부분 입니다.
+
+
+<details>
+<summary> 시작하기 </summary>
+<img width="397" height="317" alt="image" src="https://github.com/user-attachments/assets/42bacc32-f718-4ca5-886e-58ab3636eb01" />
+</details>
+
+<details>
+<summary>기본 설정 함수</summary>
+
+<img width="356" height="173" alt="image" src="https://github.com/user-attachments/assets/0fd2a442-a7e3-4e80-b7a3-9300ed7573f6" />
+
+
+</details>
+
+<details>
+<summary>Button Event 함수</summary>
+<br>
+power 버튼 클릭 시,  home상태로 초기화
+<br>
+<img width="617" height="307" alt="image" src="https://github.com/user-attachments/assets/74d12dbe-5092-4c80-b377-558a827acc3e" />
+
+<br>
+
+play 버튼 클릭 시, 말단 장치 고정을 수직 / 수평으로 설정
+<br>
+<img width="627" height="801" alt="image" src="https://github.com/user-attachments/assets/41867054-0fdc-4e7b-be7a-61a6436b3de3" />
+<br>
+
+erase 버튼 클릭 시, 말단 장치 고정을 안함으로 설정
+<br>
+<img width="632" height="544" alt="image" src="https://github.com/user-attachments/assets/93cbd7e1-b70e-4c3e-8513-d39bec28bc33" />
+<br>
+
+pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기 수행
+<br>
+<img width="642" height="626" alt="image" src="https://github.com/user-attachments/assets/6c41bf27-2c80-415b-8d15-fe2897983230" />
+<br>
+
+</details>
+
+<details>
+<summary>제어기 함수</summary>
+
+P제어 개념을 사용하여, 동작시키는 함수
+<br>
+<img width="864" height="1009" alt="image" src="https://github.com/user-attachments/assets/93c2cc48-6389-4bde-9e74-c2bd49a0a178" />
+
+</details>
+
+<details>
+<summary> 주석 </summary>
+
+<img width="532" height="806" alt="image" src="https://github.com/user-attachments/assets/87979595-51a0-46f9-95df-befcdef7102f" />
+</details>
+
+***
 
 <br><br>
 
@@ -87,8 +164,8 @@
 
 
 ## 7. 관련 내용
-- 내용에 사용된 이론에 대해서 소개하는 란 입니다.  
-- 개별 문서로 링크 걸기
+- P제어   
+
 
 
 <br>
