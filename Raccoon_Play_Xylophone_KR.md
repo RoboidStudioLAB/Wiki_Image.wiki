@@ -167,27 +167,28 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 ## 5. 작동 알고리즘
 - 사용자에게 **노래 제목**을 입력 받아 **악보**를 설정합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/6ed30607-a020-4848-8e18-5a507c430fd7)
 
 
 <br><br>
 
 - **'start', 'swing' 변수**에 따라 Raccoon의 **속도 설정**을 **무한 반복**합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/a08506e5-b031-474d-a718-198b887dc7d9)
 
 
 <br><br>
 
 - **연주 시작 함수**를 통해 **시작 위치 이동** -> **건반 타격(위치 이동, 타격)** 을 **악보 길이만큼 반복**합니다.
 
-  <img width="500" height="150" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/64b43523-0029-4f8f-884a-7ff68d8158fa)
+
 
 <br><br>
 
 - 연주가 완료되면 **'start' 변수**를 **0**으로 설정해 정지합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/9fbf6fa9-cc88-44ee-9685-33c0c4a606e1)
 
 
 <br><br>
@@ -201,36 +202,35 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
     
 - 사용자에게 원하는 노래의 **제목**을 입력 받아 **'song' 변수**에 저장합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/22d36f5c-1804-4f3a-8aa3-68dde65b7538)
 
 
 <br><br>
 
 - Raccoon의 **초기 설정**을 수행합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/8d61e54b-9fa4-4e86-931e-04e1f3655415)
 
 
 <br><br>
 
 - **각도 제어 모드**로 Raccoon을 **초기 연주 자세**로 설정하고, **속도 제어 모드**로 변경합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/4c66aa43-bd05-4378-a6ab-da03fd9c42b3)
 
 
 <br><br>
 
 - 사용자가 입력한 노래 제목 **'song'** 의 값에 따라 **악보(sheet)** 를 설정합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/7de7d121-4d54-4e06-9b05-894baaaea6f2)
 
 
 <br><br>
 
 - **'연주 시작'** 함수를 통해 실로폰을 연주하고 끝나면 **'start' 변수**를 0으로 설정하여 Raccoon을 정지합니다.
 
-  <img width="500" alt="Image" src="이미지" />
-
+  ![Image](https://github.com/user-attachments/assets/9553d7ce-b44f-4a5c-b15f-c042f9ea9f2b)
 
 <br><br>
 
@@ -250,21 +250,21 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
     
 - 만약 **'start' 변수**가 **1**이라면 **연주**를 아니라면 **정지**합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/86e4d71b-2178-4006-840a-7f71d45ece59)
 
 
 <br><br>
 
 - 만약 **'swing' 변수**가 **0**이라면 **관절 3**의 **속도**를 **각도 -65(제자리로)** 까지 가도록, **1**이라면 **-75의 속도(건반 타격)** 로 설정합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/28df798b-1f14-44c2-8228-bfc76fb801f6)
 
 
 <br><br>
 
 - **악보**에 따라 **코드에 저장**된 **관절 1**의 **각도**로 빠르게 이동합니다. 
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/45f6c28d-b382-4b27-bbb2-f538cf65f152)
 
 
 <br><br>
@@ -291,21 +291,21 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 - **'length' 변수**를 **악보(sheet)** 의 **총 문자 개수**로 설정합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/2fdc464b-2123-4bbe-951e-5c0e70d7ae35)
 
 
 <br><br>
 
 - **악보(sheet)** 의 **첫 시작 음**을 **함수 '시작 위치'** 에 넣습니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/4eb1d061-773b-4977-a582-d7c5fc9beb55)
 
 
 <br><br>
 
 - **'length' 변수**의 길이만큼 **함수 '건반 타격'** 에 음을 순차적으로 넣고 **'i' 변수**를 **1**만큼 바꿉니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/4e31de7d-7847-45fa-a936-d1bb2224d771)
 
 
 <br><br>
@@ -321,7 +321,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 - 실로폰 계이름에 따른 **관절 1**의 **각도값**을 설정합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/6d8d06ce-0e8a-4e41-9183-297cc04eabf1)
 
 
 <br><br>
@@ -337,7 +337,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 - 안정적인 시작을 위해 **악보**의 **첫 계이름 위치**로 이동 후 **1초** 기다립니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/5c44c5ad-e8a7-46fc-ad20-65fed12512f9)
 
 
 <br><br>
@@ -354,14 +354,14 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 - **'note' 변수**를 **'음' 변수(sheet의 순차적 문자)** 로 설정합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/abf7c424-9c90-449a-890f-076e67d7c57b)
 
 
 <br><br>
 
 - **'note' 변수**에 따라 **기다리거나** 혹은 **건반을 타격**합니다.
 
-  <img width="500" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/2f294ec7-5496-46b9-9830-1f01965e0c72)
 
 
 <br><br>
