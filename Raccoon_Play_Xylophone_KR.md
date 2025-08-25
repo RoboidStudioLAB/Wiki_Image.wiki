@@ -32,7 +32,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 ## 1. 준비물
 
-[*예제 파일 다운로드*](https://www.dropbox.com/scl/fi/qfy0d8zu9ey9oe13lejax/Raccoon_Keyboard_Typing.py?rlkey=qgfx0zc0tefwx7ai0kjuxfb8n&st=q20p6q1b&dl=0)
+[*예제 파일 다운로드*](https://www.dropbox.com/scl/fi/dem00dxin36kr2swu5nua/Raccoon_Play_Xylophone.block?rlkey=x1cep88nr1uao4uf5201evc5i&st=5wkuhvfn&dl=0)
 
 | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 |
 | :---: | :---: | :---: | :---: |
