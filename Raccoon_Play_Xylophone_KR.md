@@ -21,7 +21,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 예제는 **악보**, **시작 위치 이동**, **건반 타격**, **음 각도 이동** 기능으로 동작합니다.
 <br>
 
-  ![Image](https://github.com/user-attachments/assets/aaa006e5-696c-4288-a1c9-60a6f7f0ba4b)
+  ![Image](https://github.com/user-attachments/assets/aaa006e5-696c-4288-a1c9-60a6f7f0ba4b) ![Image](https://github.com/user-attachments/assets/aaa006e5-696c-4288-a1c9-60a6f7f0ba4b) ![Image](https://github.com/user-attachments/assets/aaa006e5-696c-4288-a1c9-60a6f7f0ba4b)
 
  
 <br><br>
