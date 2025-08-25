@@ -79,7 +79,7 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 
 - Raccoon의 **준비 자세**가 끝나면 **Space**를 눌러 도형 그리기를 시작합니다.
 
-  <img width="1000" alt="Image" src="이미지" />
+  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/191c9df5-893a-4139-b4a1-40b8abc711da" />
   
 
 <br><br>
