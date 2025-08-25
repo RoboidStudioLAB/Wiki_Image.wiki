@@ -256,7 +256,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 <br><br>
 
-- 만약 **'swing' 변수**가 **0**이라면 **관절 3**의 **속도**를 **각도 -65**까지 가도록, **1**이라면 **-75의 속도**로 설정합니다.
+- 만약 **'swing' 변수**가 **0**이라면 **관절 3**의 **속도**를 **각도 -65(제자리로)**까지 가도록, **1**이라면 **-75의 속도(건반 타격)**로 설정합니다.
 
   <img width="500" alt="Image" src="이미지" />
 
@@ -283,10 +283,100 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 <details>
 <summary><b>함수</b></summary>
 
+<br>
+
+<details>
+<summary><b>연주 시작</b></summary>
+
+<br>
+
+- **'length' 변수**를 **악보(sheet)**의 **총 문자 개수**로 설정합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+- **악보(sheet)**의 **첫 시작 음**을 **함수 '시작 위치'**에 넣습니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+- **'length' 변수**의 길이만큼 **함수 '건반 타격'**에 음을 순차적으로 넣고 **'i' 변수**를 **1**만큼 바꿉니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+</details>
+
+<br>
+
+<details>
+<summary><b>각도값</b></summary>
+
+<br>
+
+- 실로폰 계이름에 따른 **관절 1**의 **각도값**을 설정합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+</details>
+
+<br>
+
+<details>
+<summary><b>시작 위치</b></summary>
+
+<br>
+
+- 실로폰 계이름에 따른 **관절 1**의 **각도값**을 설정합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
 
 
 </details>
 
+<br>
+
+<details>
+<summary><b>건반 타격</b></summary>
+
+<br>
+
+- **'note' 변수**를 **'음' 변수(sheet의 순차적 문자)**로 설정합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+- **'note' 변수**에 따라 **기다리거나** 혹은 **건반을 타격**합니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+- **'length' 변수**의 길이만큼 **함수 '건반 타격'**에 음을 순차적으로 넣고 **'i' 변수**를 **1**만큼 바꿉니다.
+
+  <img width="500" alt="Image" src="이미지" />
+
+
+<br><br>
+
+</details>
+
+</details>
 
 <br>
 
