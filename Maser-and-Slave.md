@@ -1,112 +1,98 @@
-# 라쿤 Master and Slave 예제
+# [제목]
 
-<br> 
+**해당 문서는 Raccoon의 테스트 예제 설명 문서입니다.**
 
-**해당 예제는 라쿤 개발 프로젝트 중, 인턴이 작성한 테스트 예제입니다.**
+***
 
-**블록 컴포저 바로가기** 
-[Block Composer](https://rbmate.com/BlockComposer/)
+
+#### [하드웨어 설명](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/%EB%9D%BC%EC%BF%A4-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85)
+
+#### [블록 컴포저 바로가기](https://rbmate.com/BlockComposer/)
   
-**로보메이션 깃허브 바로가기**
-[Robomation github](https://github.com/RobomationLAB)
-***
+#### [로보메이션 깃허브 바로가기](https://github.com/RobomationLAB)
 
-### [초보자를 위한 블록컴포저 환경설정 가이드](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/%EB%B8%94%EB%A1%9D%EC%BB%B4%ED%8F%AC%EC%A0%80-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
-### [ 하드웨어 설명 ](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/%EB%9D%BC%EC%BF%A4-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85)
+#### [초보자를 위한 블록컴포저 환경설정 가이드](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/%EB%B8%94%EB%A1%9D%EC%BB%B4%ED%8F%AC%EC%A0%80-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-***
+
+---
+**예제에 대해 간단한 설명을 써주세요**
+<br>
+[작동영상]
+<div style="text-align: center;">
+
+  ![영상](https://github.com/user-attachments/assets/0c51227d-5e46-4787-9274-9f81a2c467e7)
+
+</div>   
+<br><br>
+
+
+
+## 1. 준비물
+[*예제 파일 다운로드*](링크)
+- 준비물을 작성하는란 입니다. (표를 통해 깔끔하게 정리합니다.)
+      | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 | 
+   | :---: | :---: | :---: | :---: |
+   | 햄스터 S<br>( 2개 ) | <img width="200" height="200" alt="1_1햄스터" src="https://github.com/user-attachments/assets/9b1f9ac0-0d80-43fd-b951-1c713d7a5312" /> | 라쿤<br> ( 1개 ) | <img width="200" height="150" alt="1_2라쿤" src="https://github.com/user-attachments/assets/3353bc44-47bb-475d-a091-29959da99dc9" />
+   | 햄스터 <br>경기장 세트 <br> ( 1개 )| <img width="200" height="200" alt="1_3경기장" src="https://github.com/user-attachments/assets/a8ffb788-cf88-4e53-a505-fc0660d05e78" /> | 햄스터 S <br>AI 카메라<br> ( 1개 ) | <img width="200" height="180" alt="1_4햄스터 S AI 카메라" src="https://github.com/user-attachments/assets/5c16ca9e-9835-4e82-86d5-10dd092320d2" />
+  
+<br><br>
+
+
+---
+
+
+## 2. 초기 환경 구성
+- 초기 환경을 어떻게 구성할지에 대해 작성하는 란 입니다.
+
+<br><br>
+
+
+---
+
+
+## 3. 작동하기
+- 블록 컴포저나 파이썬을 통해 작동하는 방법을 적는 란입니다.
+
+<br><br>
+
+
+---
+
+
+## 4. 오류 발생시 해결 방법
+- 발생 가능한 오류에 대해서 적어두는 란 입니다.
+
+<br><br>
+
+
+---
+
+
+## 5. 작동 알고리즘
+- 작동하는 알고리즘에 대해 소개하는 란 입니다.
+
+<br><br>
+
+
+---
+
+
+## 6. 코드 설명
+- 코드를 설명해주는 부분 입니다.
+
+<br><br>
+
+
+---
+
+
+## 7. 관련 내용
+- 내용에 사용된 이론에 대해서 소개하는 란 입니다.  
+- 개별 문서로 링크 걸기
+
 
 <br>
-# 예제 설명
 
-1. 라쿤0 : Master , 라쿤1 : Slave 
-2. Master를 손으로 움직이면, 이에 맞게 Slave가 동작합니다.
-3. home 버튼 클릭 시, Master와 Slave 모두 home 상태로 돌아옵니다.
-4. play 버튼 클릭 시, 말단 장치 고정 수직/ 수평으로 설정됩니다.
-5. erase 버튼 클릭 시, 말단 장치 고정 안함으로 설정됩니다.
-6. pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기가 동작합니다.
-7. 2025 여름 전시회에서 사용된 예제입니다.
+<img width="10000000" alt="Image" src="https://github.com/user-attachments/assets/aececf51-c059-4081-9fa8-87de0162b0b0" />
 
-***
-
-# 준비물 및 주의사항
-1. 라쿤 2대를 준비합니다. (라쿤0 : Master , 라쿤1 : Slave)
-2. Block Composer에서 소스코드를 불러온 뒤, 로봇과 연결해줍니다.
-3. Slave가 Master의 움직임을 따라가지 못한다면, Master를 움직여서 Slave의 엔코더값에 맞춰주세요.
-***
-
-# 코드 설명
-
-## 코드 개요
-1. 라쿤0 을 움직이면, 이에 맞게 라쿤1이 동작합니다.
-2. P 제어 개념을 사용하여, 작성되었습니다.
-3. 라쿤의 속도 제어 모드를 사용하였습니다.
-***
-
-## Flow Chart
-
-<details>
-<summary>Flow Chart 확인</summary>
-<img width="875" height="591" alt="image" src="https://github.com/user-attachments/assets/fd5596be-861c-469b-b8e3-5fe22c8c836f" />
-
-</details>
-
-***
-
-## 주요 함수 설명
-
-<details>
-<summary> 시작하기 </summary>
-<img width="397" height="317" alt="image" src="https://github.com/user-attachments/assets/42bacc32-f718-4ca5-886e-58ab3636eb01" />
-</details>
-
-<details>
-<summary>기본 설정 함수</summary>
-
-<img width="356" height="173" alt="image" src="https://github.com/user-attachments/assets/0fd2a442-a7e3-4e80-b7a3-9300ed7573f6" />
-
-
-</details>
-
-<details>
-<summary>Button Event 함수</summary>
-<br>
-power 버튼 클릭 시,  home상태로 초기화
-<br>
-<img width="617" height="307" alt="image" src="https://github.com/user-attachments/assets/74d12dbe-5092-4c80-b377-558a827acc3e" />
-
-<br>
-
-play 버튼 클릭 시, 말단 장치 고정을 수직 / 수평으로 설정
-<br>
-<img width="627" height="801" alt="image" src="https://github.com/user-attachments/assets/41867054-0fdc-4e7b-be7a-61a6436b3de3" />
-<br>
-
-erase 버튼 클릭 시, 말단 장치 고정을 안함으로 설정
-<br>
-<img width="632" height="544" alt="image" src="https://github.com/user-attachments/assets/93cbd7e1-b70e-4c3e-8513-d39bec28bc33" />
-<br>
-
-pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기 수행
-<br>
-<img width="642" height="626" alt="image" src="https://github.com/user-attachments/assets/6c41bf27-2c80-415b-8d15-fe2897983230" />
-<br>
-
-</details>
-
-<details>
-<summary>제어기 함수</summary>
-
-P제어 개념을 사용하여, 동작시키는 함수
-<br>
-<img width="864" height="1009" alt="image" src="https://github.com/user-attachments/assets/93c2cc48-6389-4bde-9e74-c2bd49a0a178" />
-
-</details>
-
-<details>
-<summary> 주석 </summary>
-
-<img width="532" height="806" alt="image" src="https://github.com/user-attachments/assets/87979595-51a0-46f9-95df-befcdef7102f" />
-</details>
-
-***
+<br><br>
