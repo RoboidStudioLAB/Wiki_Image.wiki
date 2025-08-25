@@ -30,7 +30,7 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 
 
 ## 1. 준비물
-[*예제 파일 다운로드*](링크)
+[*예제 파일 다운로드*](https://www.dropbox.com/scl/fi/f0rkememc39vpk95tmla7/Raccoon_-_.block?rlkey=1dmg1zew13hdg66i8yact50ib&st=hj2ks7rr&dl=0)
 
 | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 | 
 | :---: | :---: | :---: | :---: |
@@ -46,14 +46,14 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 ## 2. 초기 환경 구성
 - 그림을 그릴 수 있는 **종이(A4 이상)** 를 **평평한 바닥**에 놓습니다.
 
-  <img width="1000" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/d74f4bb8-999d-4f8a-8866-d8ac4dcae60f)
 
 
 <br><br>
 
 - 종이 위 **끝 부분**에 Raccoon을 올려 종이가 움직이는 것을 방지합니다.
 
-  <img width="1000" alt="Image" src="이미지" />
+  ![Image](https://github.com/user-attachments/assets/80ae2c02-982a-4d2e-b676-17014777ff10)
 
 
 <br><br>
