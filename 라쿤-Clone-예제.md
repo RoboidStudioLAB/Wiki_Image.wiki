@@ -89,14 +89,44 @@
 
 
 ## 5. 작동 알고리즘
+
+<br>
+
 - 작동하는 알고리즘에 대해 소개하는 란 입니다.
 
-- 라쿤0 : Master , 라쿤1 : Slave 
-- Master를 손으로 움직이면, 이에 맞게 Slave가 동작합니다.
-- home 버튼 클릭 시, Master와 Slave 모두 home 상태로 돌아옵니다.
-- play 버튼 클릭 시, 말단 장치 고정 수직/ 수평으로 설정됩니다.
-- erase 버튼 클릭 시, 말단 장치 고정 안함으로 설정됩니다.
-- pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기가 동작합니다.
+<br>
+
+- 라쿤0 : Master , 라쿤1 : Slave
+
+<br>
+
+***Master를 손으로 움직이면, 이에 맞게 Slave가 동작합니다.***
+
+<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/d133c548-3807-41bd-ba20-a040cc340150" />
+
+<br><br>
+
+***home 버튼 클릭 시, Master와 Slave 모두 home 상태로 돌아옵니다.***
+
+<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/ed1925b4-44ed-4f61-8c1a-c227865cd7ed" />
+
+<br><br>
+
+***play 버튼 클릭 시, 말단 장치 고정 수직/ 수평으로 설정됩니다.***
+
+<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/13685ae8-9f16-4b8d-879f-b427109e661b" />
+
+<br><br>
+
+***erase 버튼 클릭 시, 말단 장치 고정 안함으로 설정됩니다.***
+
+<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/2cfc5738-a78f-493a-8810-33c9dc5d696e" />
+
+<br><br>
+
+***pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기가 동작합니다.***
+
+<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/46c7ef44-07fd-4846-b0e2-8623294fdf74" />
 
 
 <br><br>
