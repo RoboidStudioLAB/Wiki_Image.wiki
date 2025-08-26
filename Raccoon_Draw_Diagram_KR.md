@@ -73,7 +73,7 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 
 - 그리고 싶은 **도형의 이름**을 입력합니다.
 
-  ![Image](https://github.com/user-attachments/assets/60dbfe3e-93d7-4c85-878e-9353f72041a4)
+  ![Image](https://github.com/user-attachments/assets/625fe4dd-2405-491e-b0b4-23c766d49048)
 
 
 <br><br>
