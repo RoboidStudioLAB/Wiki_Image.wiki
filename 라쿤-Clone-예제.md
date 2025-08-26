@@ -96,19 +96,10 @@
 
 <br>
 
-- 라쿤0 : Master , 라쿤1 : Slave
-
-<br>
-
-***Master를 손으로 움직이면, 이에 맞게 Slave가 동작합니다.***
-
-<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/d133c548-3807-41bd-ba20-a040cc340150" />
-
-<br><br>
-
 ***home 버튼 클릭 시, Master와 Slave 모두 home 상태로 돌아옵니다.***
 
 <img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/ed1925b4-44ed-4f61-8c1a-c227865cd7ed" />
+
 
 <br><br>
 
@@ -216,7 +207,7 @@
 <br>
 
 
----
+
 
 
 ## 7. 관련 내용
