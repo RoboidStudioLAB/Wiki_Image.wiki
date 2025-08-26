@@ -98,28 +98,15 @@
 
 <br>
 
-***home 버튼 클릭 시, Master와 Slave 모두 home 상태로 돌아옵니다.***
+| Event    | video                                    | description |
+| ---------- | ---------------------------------------------- | ------------------ |
+| power 버튼 클릭 |<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/71503d3c-547c-4918-8c53-c977205a1705" /> | power 버튼 클릭 시, home 상태로 초기화됩니다. |
+| play 버튼 클릭 | <img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/46762d1f-99fc-4863-8e15-382cd043d27b" /> | play 버튼 클릭 시, 말단 장치 고정을 수평 / 수직으로 설정합니다. | 
+| erase 버튼 클릭 |<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/ddb47757-ad23-45e1-b95b-ef3ab13a8231" />| play 버튼 클릭 이후 관절4는 수평 / 수직으로 고정되어 움직이지 않습니다. 이럴 때는 erase버튼을 눌러서 말단 장치 고정을 안함으로 설정합니다.
+| pick 버튼 클릭 |<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/8565d47d-b4b1-4257-9f9b-6f91dd066589" />| pick 버튼 클릭 시, 말단 장치로 사물 잡기 / 놓기를 수행합니다.
+  
 
-<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/71503d3c-547c-4918-8c53-c977205a1705" />
 
-
-<br><br>
-
-***play 버튼 클릭 시, 말단 장치 고정 수직/ 수평으로 설정됩니다.***
-
-<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/46762d1f-99fc-4863-8e15-382cd043d27b" />
-
-<br><br>
-
-***erase 버튼 클릭 시, 말단 장치 고정 안함으로 설정됩니다.***
-
-<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/ddb47757-ad23-45e1-b95b-ef3ab13a8231" />
-
-<br><br>
-
-***pick 버튼 클릭 시, 말단 장치로 잡기 / 놓기가 동작합니다.***
-
-<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/8565d47d-b4b1-4257-9f9b-6f91dd066589" />
 
 
 <br><br>
