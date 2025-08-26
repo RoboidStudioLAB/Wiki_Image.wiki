@@ -77,7 +77,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
   ![image](https://github.com/user-attachments/assets/7c0af05e-3e12-4c50-9b51-6e42bec4b83a)
 
-  <img width="1000" alt="Image" src="https://github.com/user-attachments/assets/16d1d24a-2812-4023-bd61-98b164ef8a3c" />
+  <img width="1000" alt="Image" src="https://github.com/user-attachments/assets/8f18a5e4-43cf-4aaa-96c4-7fad2e028f21" />
 
 
 <br><br>
