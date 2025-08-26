@@ -56,21 +56,21 @@
 
 - 라쿤 2대를 Block Composer와 연결해줍니다.
 
-<img width="112" height="172" alt="image" src="https://github.com/user-attachments/assets/7ca8e315-f213-4367-9b81-27cc67aa98fc" />
+  <img width="112" height="172" alt="image" src="https://github.com/user-attachments/assets/7ca8e315-f213-4367-9b81-27cc67aa98fc" />
 
 
 <br><br>
 
 - 돋보기 기능을 사용하여, 라쿤0 / 라쿤1 을 구분해주세요.
 
-<img width="554" height="330" alt="image" src="https://github.com/user-attachments/assets/1d426999-c9a4-490c-89de-93898c9381b4" />
+  <img width="554" height="330" alt="image" src="https://github.com/user-attachments/assets/1d426999-c9a4-490c-89de-93898c9381b4" />
 
 
 <br><br>
 
 - 코드 실행을 누른 뒤, 라쿤0을 조작해주세요.
 
-<img width="540" height="487" alt="image" src="https://github.com/user-attachments/assets/4508592e-f0f4-41bb-9ae0-9e464c743a4a" />
+  <img width="540" height="487" alt="image" src="https://github.com/user-attachments/assets/4508592e-f0f4-41bb-9ae0-9e464c743a4a" />
 
 
 <br><br>
