@@ -28,7 +28,7 @@
 
 
 ## 1. 준비물
-
+[*예제 파일 다운로드*](https://www.dropbox.com/scl/fi/58sw9hccgn0tayhepjqkd/Raccoon_Clone.block?rlkey=v38240r4e4ay0ej1ctmy1nwcu&st=1qnqi03y&dl=0)
    | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 | 
    | :---: | :---: | :---: | :---: |
    | 라쿤(5대 ) |  <img width="200" alt="Image" src="https://github.com/user-attachments/assets/6aed75da-3092-4295-9ef7-e8956efa5bae" /> | USB동글<br> ( 5개 ) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/fa6cd2c0-6b81-4f6f-bdc1-1d644c025d83" />
