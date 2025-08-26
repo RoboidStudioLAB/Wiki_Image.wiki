@@ -64,7 +64,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 <br><br>
 
-- RaccoonBot의 **실로폰 연주 준비 자세**에 맞춰 **말단 장치 끝** 부분이 실로폰의 **가운데 건반 바깥쪽**에 오도록 배치하고 **대시보드**의 **모터 제어**를 끕니다..
+- RaccoonBot의 **실로폰 연주 준비 자세**에 맞춰 **말단 장치 끝** 부분이 실로폰의 **가운데 건반 바깥쪽**에 오도록 배치하고 **대시보드**의 **모터 제어**를 끕니다.
   
   <img width="500" alt="Image" src="https://github.com/user-attachments/assets/f03301e8-6af5-42c8-a1f1-5427d3efa00b" />
 
@@ -76,8 +76,6 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 - 이후 RaccoonBot의 **말단 장치 끝** 부분을 건반마다 위치시키고 **Joint 1번의 각도**를 확인하고 기록합니다.
 
   ![image](https://github.com/user-attachments/assets/7c0af05e-3e12-4c50-9b51-6e42bec4b83a)
-
-<br>
 
   <img width="1000" alt="Image" src="https://github.com/user-attachments/assets/16d1d24a-2812-4023-bd61-98b164ef8a3c" />
 
