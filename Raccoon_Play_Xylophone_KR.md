@@ -84,7 +84,7 @@ Raccoon이 악보에 맞춰 실로폰을 연주하는 예제입니다.
 
 - 기록한 **Joint 1번의 각도**를 음에 맞춰 **각도값**을 수정합니다.
 
-  <img width="400" alt="Image" src="https://github.com/user-attachments/assets/8f18a5e4-43cf-4aaa-96c4-7fad2e028f21" />
+  <img width="1000" alt="Image" src="https://github.com/user-attachments/assets/8f18a5e4-43cf-4aaa-96c4-7fad2e028f21" />
 
 
 <br><br>
