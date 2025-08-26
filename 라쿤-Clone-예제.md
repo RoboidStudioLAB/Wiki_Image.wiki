@@ -1,13 +1,8 @@
 # [Clone]
-<img width="400"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/887af65e-e152-46f5-91c2-1885a71f3d78" />
+<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/887af65e-e152-46f5-91c2-1885a71f3d78" />
 
 
-
-<div style="text-align: center;">
-
-<img width="400"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/0c51227d-5e46-4787-9274-9f81a2c467e7" />
-
-</div> 
+<img width="400" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/0c51227d-5e46-4787-9274-9f81a2c467e7" />
 
 
 **이 예제는 라쿤 0 을 움직이면, 이에 맞게 라쿤 1 이 동작하는 예제입니다.**
