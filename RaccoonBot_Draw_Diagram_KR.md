@@ -242,7 +242,7 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 <br>
 
 <details>
-<summary><b>역기구학</b></summary>
+<summary><i>역기구학</i></summary>
 
 <br>
 
@@ -258,7 +258,7 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 <br>
 
 <details>
-<summary><b>circle(원)</b></summary>
+<summary><i>circle(원)</i></summary>
 
 <br>
 
@@ -284,7 +284,7 @@ $$z =  -20$$
 <br>
 
 <details>
-<summary><b>heart(하트)</b></summary>
+<summary><i>heart(하트)</i></summary>
 
 <br>
 
@@ -311,7 +311,7 @@ $$z =  -20$$
 <br>
 
 <details>
-<summary><b>triangle(삼각형)</b></summary>
+<summary><i>triangle(삼각형)</i></summary>
 
 <br>
 
@@ -327,7 +327,7 @@ $$z =  -20$$
 <br>
 
 <details>
-<summary><b>rectangle(사각형)</b></summary>
+<summary><i>rectangle(사각형)</i></summary>
 
 <br>
 
@@ -343,7 +343,7 @@ $$z =  -20$$
 <br>
 
 <details>
-<summary><b>star(별)</b></summary>
+<summary><i>star(별)</i></summary>
 
 <br>
 
