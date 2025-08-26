@@ -92,9 +92,21 @@
 
 ## 5. 작동 알고리즘
 
+
+
+<details>
+<summary> Flow Chart </summary>
+
 <br>
 
-- 작동하는 알고리즘에 대해 소개하는 란 입니다.
+<img width="762" height="642" alt="image" src="https://github.com/user-attachments/assets/da793005-dee0-4dfe-bbf1-38135bf14a94" />
+
+</details>
+
+
+
+<details>
+<summary> 버튼 Event </summary>
 
 <br>
 
@@ -105,7 +117,7 @@
 | erase 버튼 |<img width="500" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/ddb47757-ad23-45e1-b95b-ef3ab13a8231" />| play 버튼 클릭 이후 관절4는 수평 / 수직으로 고정되어 움직이지 않습니다. 이럴 때는 erase버튼을 눌러서 말단 장치 고정을 안함으로 설정합니다.
 | pick 버튼 |<img width="500" height ="300"  alt="라쿤 따라하기" src="https://github.com/user-attachments/assets/8565d47d-b4b1-4257-9f9b-6f91dd066589" />| pick 버튼 클릭 시, 말단 장치로 사물 잡기 / 놓기를 수행합니다.
   
-
+</details>
 
 
 
@@ -136,6 +148,10 @@
 **라쿤 0 / 라쿤 1 의 제어 모드를 설정합니다.**
 
 <img width="356" height="173" alt="image" src="https://github.com/user-attachments/assets/0fd2a442-a7e3-4e80-b7a3-9300ed7573f6" />
+
+**버튼 Event에 사용되는 변수를 0으로 초기화합니다.**
+
+<img width="1051" height="411" alt="image" src="https://github.com/user-attachments/assets/31e7af5e-bc85-45af-b2b2-adb0b39b816d" />
 
 
 </details>
