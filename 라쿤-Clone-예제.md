@@ -149,15 +149,18 @@
 
 <img width="356" height="173" alt="image" src="https://github.com/user-attachments/assets/0fd2a442-a7e3-4e80-b7a3-9300ed7573f6" />
 
+<br>
+
 **버튼 Event에 사용되는 변수를 0으로 초기화합니다.**
 
-<img width="1051" height="411" alt="image" src="https://github.com/user-attachments/assets/31e7af5e-bc85-45af-b2b2-adb0b39b816d" />
+<img width="356" height="173" alt="image" src="https://github.com/user-attachments/assets/31e7af5e-bc85-45af-b2b2-adb0b39b816d" />
 
 
 </details>
 
 <details>
 <summary>Button Event 함수</summary>
+
 <br>
 
 **power 버튼 클릭 시,  home상태로 초기화**
