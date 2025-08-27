@@ -1,14 +1,16 @@
 
-## P 제어란
+# P 제어란
 
 ***P제어(비례제어)는 목표값과 현재 값의 차이에 비례하여 조작량을 조절하는 제어방식으로 쉽게 이야기하면 오차의 정도가 input에 1차 곡선(y=ax)으로 적용된다는 뜻이다.***
 
-<img width="217" height="76" alt="image" src="https://github.com/user-attachments/assets/dbedd692-eef9-438e-a648-dba41636cc7e" />  
+### 기본 개념
+**수식 : u(t)= Kp x ​e(t)**
 
-- p 제어는 위 식과 같이 오차를 상수(p gain)와 곱해서 input에 그대로 적용한다.
-- 이 p제어에서 사용하는 상수를 p gain이라 하며, 이 상수의 값에 따라 오차에 대한 input 정도가 달라진다. 
-- P 제어식 : input = error * p gain**
+> u(t) : 제어기 출력 (조작량) ,  e(t) : 오차 (목표값과 실제 출력의 차이) ,  Kp : 비례 이득 (Proportional gain, P gain)  
 
+> 제어기의 출력 u(t)는 오차 e(t) = r(t) - y(t) (목표값 - 실제값)에 비례하는 제어 방식입니다.  
+
+> 오차가 클수록 제어 입력도 커지고, 오차가 작으면 제어 입력도 작아집니다.
 
 <br><br>
 
