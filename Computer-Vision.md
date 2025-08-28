@@ -25,8 +25,11 @@
 ## 컴퓨터 비전의 주요 단계
 
 1. **이미지 획득(Image Acquisition)**: 카메라나 센서를 통해 데이터를 수집  
+
 2. **전처리(Preprocessing)**: 노이즈 제거, 해상도 조정, 색 보정  
+
 3. **특징 추출(Feature Extraction)**: 엣지, 윤곽선, 색상 등 추출  
+
 4. **해석 및 판단(Interpretation)**: 객체 인식, 분류, 추적 등
 
 <br><br>
@@ -40,15 +43,21 @@
 - **필터링**: GaussianBlur, Sharpen, Canny Edge Detection
 - **이미지 변환**: 이미지 회전, Resizing, 이진화
 
+<br>
+
 ###  객체 인식 (Object Detection)
 
 - **YOLO (You Only Look Once)**
 - **SSD**, **Faster R-CNN**
 
+<br>
+
 ###  얼굴 인식 (Face Recognition)
 
 - 얼굴 감지, 특징 추출, 식별 과정으로 진행
 - 사용 라이브러리: OpenCV, Dlib, FaceNet
+
+<br>
 
 ###  딥러닝 기반 비전
 
