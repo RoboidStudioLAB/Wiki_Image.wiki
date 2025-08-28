@@ -1,41 +1,49 @@
-# 4DoF Kinematics
+# [4DoF Kinematics]
  
- 기구학은 로봇의 관절 좌표와 공간의 배치를 다루는 학문이다.
- 
- 실습에서는 로봇팔의 각 관절의 각도를 통해서 로봇팔의 말단 위치를 알아내는 방식인 **Forward Kinematics (순기구학)** 과
-<br>
- 로봇팔의 말단 위치를 통해 로봇팔의 각 관절의 각도를 구하는 **Inverse Kinematics (역기구학)** 을 이용한다.
 
-  <div align="center">
+### 기구학이란?
 
- <img src="https://github.com/user-attachments/assets/5a80982d-9776-4aa6-9c2c-fdba824075ee" width="724" height="186" alt="7_3-1" />
-
- </div>
+- 로봇의 **관절 좌표**와 **공간 배치** 간의 **관계**를 다루는 학문입니다.
 
 <br>
-
-본 프로젝트에서는 말단 집게를 **수평으로 고정**하여 사용하므로, **3자유도(3DoF, Degrees of Freedom)** 모델을 우선적으로 분석하였고, 이후에는 말단까지의 추가적인 링크 길이를 보정하는 방식으로 해석을 진행하였다.
-
  
+이 페이지는 로봇팔의 **각 관절 각도**를 이용해 **말단(End-effector)** 위치를 계산하는 방식인 **Forward Kinematics (순기구학)**,
+<br>
+로봇팔의 **말단(End-effector)** 위치를 이용해 **각 관절의 각도**를 구하는 방식인 **Inverse Kinematics (역기구학)** 에 대해 기술되어 있습니다.
+
 <br>
 
- <div align="center">
+본 기술 문서에서는 **말단 장치**를 **수평으로 고정**을 기준으로 **3자유도(3DoF, Degrees of Freedom)** 모델을 우선적으로 분석하였고,
+<br>
+이후 **말단 장치**의 **링크 길이**를 고려하는 방식으로 해석을 진행하였습니다.
 
-  <img src="https://github.com/user-attachments/assets/17d3bd79-796f-4db8-8b7d-57dabf09db2e" width="500" height="500" alt="7_3-2" />
+<br><br>
 
- </div>
- 
- **라쿤 파라미터**
-* **링크 길이** *(단위: cm)*  **:**
-  * $L_1 = 0$
-  * $L_2 = 10$
-  * $L_3 = 10$
-  * $L_4 = 6$
+---
 
- * **관절 각도:** $\theta_1,  \theta_2,  \theta_3$
+### 들어가기에 앞서~
+
+- 기구학에서 사용되는 파라미터에 대한 **Raccoon** 로봇팔의 수치는 다음과 같습니다.
+
+| Raccoon | 기구학 |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/6e59013f-3f2f-4256-bdb9-7f7dc80a1d0e" width="600" alt="7_3-1" /> | <img src="https://github.com/user-attachments/assets/17d3bd79-796f-4db8-8b7d-57dabf09db2e" height="300" alt="7_3-2" /> |
+
+
+* **링크 길이** *(단위: mm)* :
+  * $L_1 = 0$  *(xy평면 즉, 원점을 Joint 2로 설정하기 위해 0으로 설정)*
+  * $L_2 = 100$
+  * $L_3 = 100$
+  * $L_4 = 92.5$
+
+<br>
+
+* **관절 각도** :
+  * $\theta_1 = Joint 1$
+  * $\theta_2 = Joint 2$
+  * $\theta_3 = Joint 3$
  
  로봇의 말단은 항상 **지면과 수평**으로 설정한다.
- 
 
 <br><br>
 
