@@ -83,7 +83,7 @@
 | 과정 | 이미지 | 수식 |
 | --- | :---: | --- |
 | **$\theta_1$ 계산** <br><br> XY 평면에서의 방향을 결정하는 값 <br> 팔이 어느 방향을 향하고 있는가 | <img src="https://github.com/user-attachments/assets/17d3bd79-796f-4db8-8b7d-57dabf09db2e" height="300" alt="7_3-2" /> |  $$\theta_1 = \text{atan2}(Y, X)$$ |
-| **평면 좌표 변환** <br><br> $W$ = XY 평면에서 목표점까지의 수평 거리 <br> $H$ = 목표점의 높이 <br> $H'$ = End-effector를 고려한 목표점의 높이 | <img src="https://github.com/user-attachments/assets/9444fb13-d6f4-4907-894a-c51e8d229e8b" height="250" alt="7_3-3" /> |  $$H = Z, \quad W = \sqrt{X^2 + Y^2}$$ <br> $$H' = H - L_4, \quad W' = W$$ |
+| **평면 좌표 변환** <br><br> $W$ = XY 평면에서 목표점까지의 수평 거리 <br> $H$ = 목표점의 높이 <br> $H'$ = End-effector를 고려한 목표점의 높이 | <img src="https://github.com/user-attachments/assets/9444fb13-d6f4-4907-894a-c51e8d229e8b" height="200" alt="7_3-3" /> |  $$H = Z, \quad W = \sqrt{X^2 + Y^2}$$ <br> $$H' = H - L_4, \quad W' = W$$ |
 | **거리 D 계산 및 $\theta_3$ 계산 (코사인 법칙)** | <img src="https://github.com/user-attachments/assets/5522f899-9c55-426e-b2bc-21c3b8858b9d" width="250" alt="7_3-4" /> | $$D = \sqrt{W'^2 + (H' - L_1)^2}$$ <br> $$\cos(\theta_3) = \frac{L_2^2 + L_3^2 - D^2}{2 L_2 L_3}$$ <br> $$\sin(\theta_3) = \pm \sqrt{1 - (\cos(\theta_3))^2}$$ <br> $$\theta_3 = \text{atan2}(\sin(\theta_3), \cos(\theta_3))$$ |
 | **$\theta_2$ 계산** <br><br> $\beta$ = 목표점까지 직선이 이루는 각도 <br> $\alpha$ = $L_2$와 $L_3$이 이루는 각도 | <img src="https://github.com/user-attachments/assets/21f32287-28f6-4697-b248-16e32f756627" width="250" alt="7_3-5" /> | $$\beta = \text{atan2}(H'-L_1, W')$$ <br> $$\cos(\alpha) = \frac{D^2 + L_2^2 - L_3^2}{2 L_2 D}$$ <br> $$\sin(\alpha) = \pm \sqrt{1 - (\cos(\alpha))^2}$$ <br> $$\alpha = \text{atan2}(\sin(\alpha), \cos(\alpha))$$ <br> $$\theta_2 = \beta - \alpha$$ |
 
