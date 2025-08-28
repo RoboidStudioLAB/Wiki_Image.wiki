@@ -368,7 +368,7 @@ $$z =  -20$$
 
 [4DoF Kinematics](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/4Dof-Kinematics(%EA%B8%B0%EA%B5%AC%ED%95%99))
 
-[P 제어 이론](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/P-%EC%A0%9C%EC%96%B4-%EC%9D%B4%EB%A1%A0)
+[P 제어 이론](https://github.com/RoboidStudioLAB/Wiki_Image/wiki/P-%EC%A0%9C%EC%96%B4(%EB%B9%84%EB%A1%80-%EC%A0%9C%EC%96%B4))
 
 <br>
 
