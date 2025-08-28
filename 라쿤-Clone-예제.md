@@ -70,7 +70,7 @@
 
 <br><br>
 
-- 코드 실행을 누른 뒤, **라쿤 [0]**을 조작해주세요.
+- 코드 실행을 누른 뒤, **라쿤 [0]** 을 조작해주세요.
 
   <img width="540" height="487" alt="image" src="https://github.com/user-attachments/assets/4508592e-f0f4-41bb-9ae0-9e464c743a4a" />
 
