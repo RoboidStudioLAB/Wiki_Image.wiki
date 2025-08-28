@@ -29,7 +29,6 @@
 | :---: | :---: |
 | <img src="https://github.com/user-attachments/assets/6e59013f-3f2f-4256-bdb9-7f7dc80a1d0e" width="600" alt="7_3-1" /> | <img src="https://github.com/user-attachments/assets/17d3bd79-796f-4db8-8b7d-57dabf09db2e" height="300" alt="7_3-2" /> |
 
-
 * **링크 길이** *(단위: mm)*:
   * $L_1 = 0$  *(xy평면 즉, 원점을 Joint 2로 설정하기 위해 0으로 설정)*
   * $L_2 = 100$
@@ -53,9 +52,15 @@
  
  - **각 관절의 각도**를 기반으로 **말단(End-effector)** 의 좌표를 구하는 과정입니다.
  
-| 이미지 | 설명 |
+| 이미지 | 수식 |
 | :---: | --- |
 | <img src="https://github.com/user-attachments/assets/17d3bd79-796f-4db8-8b7d-57dabf09db2e" height="400" alt="7_3-2" /> | **Z 좌표**: $$Z = L_1 + L_2 \sin(\theta_2) + L_3 \sin(\theta_2 + \theta_3)$$ <br> **P (수평 거리)**: $$P = L_2 \cos(\theta_2) + L_3 \cos(\theta_2+\theta_3) + L_4$$ <br> **X좌표**: $$X = P \cos(\theta_1)$$ <br> **Y좌표**: $$Y = P \sin(\theta_1)$$ |
+
+<br>
+
+- $P$는 **XY** 평면에서의 거리(팔이 뻗어나간 길이)입니다.
+- ​X,Y 좌표: $𝜃_1$은 베이스(기둥)에서의 회전 각도라서, $P$를 단순히 원점 기준으로 회전시킨 결과가 X,Y가 됩니다.
+- Z 좌표: 팔이 위아래로 꺾이는 각도 $𝜃_2, 𝜃_3$에 따라 높이가 달라집니다.
 
 <br>
 
@@ -75,7 +80,7 @@
  
 - **말단(End-effector)** 의 **위치 (X,Y,Z)** 를 기반으로 각 관절의 각도를 구하는 과정입니다.
 
-| 과정 | 이미지 | 설명 |
+| 과정 | 이미지 | 수식 |
 | :---: | :---: | --- |
 | $\theta_1$ 계산 | <img src="https://github.com/user-attachments/assets/17d3bd79-796f-4db8-8b7d-57dabf09db2e" height="400" alt="7_3-2" /> |  $$\theta_1 = \text{atan2}(Y, X)$$ |
 | 평면 좌표 변환 | <img src="https://github.com/user-attachments/assets/9444fb13-d6f4-4907-894a-c51e8d229e8b" height="250" alt="7_3-3" /> |  $$H = Z, \quad W = \sqrt{X^2 + Y^2}$$ <br> $$H' = H - L_4, \quad W' = W$$ |
