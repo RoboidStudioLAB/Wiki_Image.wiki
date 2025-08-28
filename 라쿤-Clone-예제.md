@@ -224,7 +224,8 @@
 <details>
 <summary> 주석 </summary>
 
-<img width="532" height="806" alt="image" src="https://github.com/user-attachments/assets/87979595-51a0-46f9-95df-befcdef7102f" />
+<img width="560" height="1167" alt="image" src="https://github.com/user-attachments/assets/ebbfd1a7-a77b-4a5b-b41b-a7a4b040c621" />
+
 </details>
 
 <br><br>
