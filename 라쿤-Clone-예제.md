@@ -196,25 +196,25 @@
 
 **P 제어 개념을 사용하여, 동작시키는 함수**
 
-<img width="995" height="663" alt="image" src="https://github.com/user-attachments/assets/9c556fa1-f2de-4205-9f1d-7472f0f32c08" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9c556fa1-f2de-4205-9f1d-7472f0f32c08" />
 
 <br><br>
 
 **P 제어 & 무한 반복하기에서 과도한 패킷 전송 방지 버전**
 
-<img width="864" height="1009" alt="image" src="https://github.com/user-attachments/assets/93c2cc48-6389-4bde-9e74-c2bd49a0a178" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/93c2cc48-6389-4bde-9e74-c2bd49a0a178" />
 
 <br><br>
 
 **PI 제어 개념을 사용하여, 동작시키는 함수**
 
-<img width="1110" height="917" alt="image" src="https://github.com/user-attachments/assets/eb0b15cd-b443-4eca-9b5b-055caa1c0229" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/eb0b15cd-b443-4eca-9b5b-055caa1c0229" />
 
 <br><br>
 
 **PID 제어 개념을 사용하여, 동작시키는 함수**
 
-<img width="1179" height="1142" alt="image" src="https://github.com/user-attachments/assets/9a1c8d8e-7ca1-4e5c-8dab-522ffd5ea10b" />
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/9a1c8d8e-7ca1-4e5c-8dab-522ffd5ea10b" />
 
 
 <br><br>
