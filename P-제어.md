@@ -168,5 +168,6 @@ PI 제어 (비례·적분 제어)는 편차를 축적하기 위해 어느 정도
 
 
 ## 출처
-https://thisisreal.tistory.com/8
+https://thisisreal.tistory.com/8  
+https://m.blog.naver.com/ok1659/222288719272
 
