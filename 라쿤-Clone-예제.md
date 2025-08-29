@@ -33,7 +33,7 @@
 [*예제 파일 다운로드*](https://www.dropbox.com/scl/fi/o26c5xjwl0fmtpzfn3ytt/Raccoon_Clone.block?rlkey=betfx6wxjzhw7xjh6t352fegx&st=r8a0v1em&dl=0)
    | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 | 
    | :---: | :---: | :---: | :---: |
-   | 라쿤(5대 ) |  <img width="200" alt="Image" src="https://github.com/user-attachments/assets/6aed75da-3092-4295-9ef7-e8956efa5bae" /> | USB동글<br> ( 5개 ) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/fa6cd2c0-6b81-4f6f-bdc1-1d644c025d83" />
+   | 라쿤(5대 ) |  <img width="200" alt="Image" src="https://github.com/user-attachments/assets/912bd02f-ecae-4c8c-b7e6-5f952edaa7d3" /> | USB동글<br> ( 5개 ) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/fa6cd2c0-6b81-4f6f-bdc1-1d644c025d83" />
   
 <br><br>
 
