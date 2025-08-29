@@ -88,7 +88,7 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 
 | 도형 <br> (이름) | 원 (동그라미) | 삼각형 (세모) | 사각형 (네모) | 하트 | 별 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| 이미지 | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/e4bb6d7d-51ae-46f8-bbc0-cbc3b0d1058b" /> | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/df64d4d0-d80b-49cd-95aa-5605cbb50b6d" /> | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/c00faed6-1256-457c-9b39-adf186ddb9bc" /> | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/475c97ad-a669-4231-a44f-5f722f535ccb" /> | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/b116c396-5cfd-405a-9937-7451ce357c4d" /> |
+| 이미지 | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/9a05bb05-3b66-4610-bbcb-ed96bbe416c6" /> | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/8749847e-6b83-4c88-ba03-b9abca48a39c" /> | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/f32ae16d-c0f3-4561-b559-6e69b3d97abc" /> | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/fdfc9681-e1ed-4bb2-aa3d-66e3d2d9179a" /> | <img width="150" alt="Image" src="https://github.com/user-attachments/assets/90308509-576a-480c-b1fe-eaa6fc5e2253" /> |
 
 
 <br><br>
