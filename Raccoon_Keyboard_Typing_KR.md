@@ -91,7 +91,7 @@ Raccoon이 입력된 문장을 직접 키보드로 반복 타이핑하는 예제
 
 - **오른쪽 위 재생 버튼**을 눌러 코드를 실행합니다.
 
-  <img width="1500" alt="Image" src="https://github.com/user-attachments/assets/4f7ce5bf-3c7b-467f-bde2-eb4daea5f131" />
+  <img width="1500" alt="Image" src="https://github.com/user-attachments/assets/adffe618-8c74-4a23-908a-ff0e02c16070" />
 
 <br><br>
 
@@ -115,29 +115,31 @@ Raccoon이 입력된 문장을 직접 키보드로 반복 타이핑하는 예제
 ## 5. 작동 알고리즘
 - 사용자가 코드에 반복 타이핑할 문장을 **영어**로 **["문장"]** 입력하고 코드를 실행합니다. 
 
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/78056e0e-83d0-4392-a9c0-40b78b0fce89" />
+  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/44d8d35a-a3b0-493f-82e5-8c0113855a4b" />
 
 <br><br>
 
 - Raccoon이 **타이핑 자세**로 이동 후 **로그 출력**과 **BEEP 소리**와 함께 타이핑을 시작합니다.
 
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/34250add-1295-4f03-a9b1-9cd1ad9e8a80" />
+  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/527278ba-0982-46d5-9460-31123bb88782" />
 
 <br><br>
 
 - 대문자는 **Caps Lock 토글**로 제어하여 입력합니다.
 
-  <img width="500" height="150" alt="Image" src="https://github.com/user-attachments/assets/73b41e4c-7390-4573-9e8a-c1aa441eb596" />
+  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/f14efcc1-79dc-4a63-8623-f1cd41afdb71" />
 
 <br><br>
 
 - 입력 도중 실시간으로 잘못된 키 입력을 감지하며 **오입력**시 **ENGINE 소리**와 함께 **단어를 건너뛰고 Enter** 후 다음 단어로 진행합니다.
 
-  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/589bf472-e314-411e-bfb2-37913c58b777" />
+  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/2f4af5ea-e2c2-4a44-a8e5-c96cedd16e7d" />
 
 <br><br>
 
 - 오류 없이 문장 입력을 완료하면 초기 자세로 돌아와 **GOOD JOB 소리**를 내고 다음 문장을 다시 작성합니다.
+
+  <img width="500" alt="Image" src="https://github.com/user-attachments/assets/5e9ccf00-78fe-4620-b7c2-f28a74993499" />
 
 <br><br>
 
