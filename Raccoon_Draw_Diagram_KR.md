@@ -34,7 +34,7 @@ Raccoon이 사용자의 입력에 따라 다양한 도형을 그리는 예제입
 
 | 제품명(수량) | 이미지 | 제품명(수량) | 이미지 | 
 | :---: | :---: | :---: | :---: |
-| Raccoon<br> (1개) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/6aed75da-3092-4295-9ef7-e8956efa5bae" /> | 펜홀더 말단 장치<br> (1개) | <img width="50" alt="Image" src="https://github.com/user-attachments/assets/adead6a0-2cdd-4fe7-bb95-6e4d01383b48" /> |
+| Raccoon<br> (1개) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/912bd02f-ecae-4c8c-b7e6-5f952edaa7d3" /> | 펜홀더 말단 장치<br> (1개) | <img width="50" alt="Image" src="https://github.com/user-attachments/assets/adead6a0-2cdd-4fe7-bb95-6e4d01383b48" /> |
 | 종이<br> (1장) | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/0368e458-8751-4248-b69d-816506472443" /> | Block Composer | <img width="200" alt="Image" src="https://github.com/user-attachments/assets/f06909aa-91f6-4f47-8c4d-2a0044d99c49" /> |
 
   
